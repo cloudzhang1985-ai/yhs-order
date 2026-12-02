@@ -161,7 +161,7 @@ const TIERS=['店铺A','店铺B','店铺C','批发A','批发B','批发C'];
 const ACC=['100-499','500+'];
 const TIER_INFO=[];
 const DEFAULT_PIN='';
-const STOCK_URL='';  // Google Sheets 发布为 CSV 的网址：第一列型号，第二列库存
+const STOCK_URL='https://docs.google.com/spreadsheets/d/1Log1AbBm4YOfTdCjf5eg0FXqcqLAgiaZzMhUhxVGMsQ/gviz/tq?tqx=out:csv&sheet=LA%E5%BA%93%E5%AD%98';  // Google Sheets 发布为 CSV 的网址：第一列型号，第二列库存
 let STOCK=null;
 const items=DATA.items, IMGS=DATA.imgs;
 const byM={}; items.forEach((it,i)=>{it.idx=i;byM[it.m]=it;it.s=(it.m+' '+it.cn+' '+it.en+' '+it.c).toLowerCase()});
